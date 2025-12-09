@@ -1,0 +1,42 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto 4rem;
+  padding: 2rem 2rem;
+}
+
+/* Main intro content card */
+.intro {
+  max-width: min(900px, 95%);
+  margin: 2.5rem auto;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  background: whitesmoke;
+  border-radius: 1.25rem;
+  box-shadow:
+    0 8px 40px rgba(30, 40, 60, 0.09),
+    0 2px 12px rgba(30, 40, 60, 0.03);
+  border: 1px solid rgba(27, 6, 6, 0.8);
+  opacity: 0.77;
+}
+
+.intro h2 {
+  color: #1e3a8a;
+  margin-bottom: 0.95rem;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.intro p {
+  font-size: 1.13rem;
+  color: #263043;
+  font-weight: 500;
+}
+
+/* Responsive tweaks */
+@media (max-width: 820px) {
+  .intro {
+    padding: 1.2rem 0.7rem;
+  }
+  .intro h2 {
+    font-size: 1.3rem;
+  }
+}

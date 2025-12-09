@@ -1,0 +1,181 @@
+/* ===== Destinations Container ===== */
+.destinations-container {
+  max-width: 1200px;
+  margin: 0 auto 4rem;
+  padding: 2rem 2rem;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 1rem;
+}
+
+/* ===== Intro Section ===== */
+.destinations-intro {
+  text-align: center;
+  margin-bottom: 3rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.destinations-intro h2 {
+  color: #1e3a8a;
+  margin-bottom: 0.95rem;
+  font-size: 2rem;
+  font-weight: 900;
+  background-color: whitesmoke;
+  opacity: 0.69;
+  border-radius: 7cap;
+  border: 2px solid #1e3a8a;
+}
+
+.destinations-intro p {
+  font-size: 1.13rem;
+  color: #263043;
+  font-weight: 500;
+  background-color: whitesmoke;
+  border-radius: 7cap;
+  opacity: 0.77;
+  border: 2px solid #1e3a8a;
+}
+
+/* ===== Destinations Grid & Cards ===== */
+.destinations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2.4rem;
+  padding-bottom: 2rem;
+}
+
+.destination-card {
+  background: rgba(255, 255, 255, 0.98);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(30, 60, 90, 0.17);
+  transition: transform 0.3s, box-shadow 0.35s;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.destination-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 38px rgba(30, 60, 90, 0.19);
+}
+
+.card-image {
+  height: 160px;
+  width: 100%;
+  object-fit: cover;
+  background: #f0f4fa;
+  display: block;
+}
+
+/* Force image size in case of conflicts */
+.destination-card img {
+  width: 100% !important;
+  height: 160px !important;
+  object-fit: cover !important;
+}
+
+.card-content {
+  padding: 1.5rem;
+}
+
+.card-content h3 {
+  color: #1e3a8a;
+  margin-bottom: 0.75rem;
+  font-size: 1.28rem;
+  font-weight: 700;
+}
+
+.card-content p {
+  color: #2a2e38;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  font-size: 1.06em;
+}
+
+.card-highlights {
+  list-style-type: none;
+  margin: 1rem 0;
+  padding: 0;
+}
+
+.card-highlights li {
+  padding: 0.49rem 0;
+  border-bottom: 1px solid #f1f5f9;
+  display: flex;
+  align-items: center;
+  font-size: 1.02em;
+  color: #173a77;
+  font-weight: 600;
+}
+
+.card-highlights li:before {
+  content: "✓";
+  color: #10b981;
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+
+.card-highlights li:last-child {
+  border-bottom: none;
+}
+
+/* ===== Map Section ===== */
+.destinations-map-section {
+  margin: 4rem 0 2rem 0;
+  text-align: center;
+}
+
+.destinations-map-section h2 {
+  color: #1e3a8a;
+  margin-bottom: 1.4rem;
+  font-size: 1.45rem;
+  font-weight: 700;
+  background-color: whitesmoke;
+  border: 2px solid #1e3a8a;
+  width: fit-content;
+  padding: 0.8rem 2rem;
+  text-align: center;
+  border-radius: 7cap;
+  opacity: 0.69;
+}
+
+.destinations-map-container {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1.4rem;
+  box-shadow: 0 4px 18px rgba(30, 60, 90, 0.09);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Route Map Image Styles */
+.route-map-image {
+  width: 100%;
+  height: auto;
+  border-radius: 0.6rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Responsive Styles ===== */
+@media (max-width: 820px) {
+  .destinations-grid {
+    grid-template-columns: 1fr;
+  }
+  .card-image {
+    height: 140px;
+  }
+}
+
+@media (max-width: 480px) {
+  .destinations-container {
+    padding: 0 1rem;
+  }
+  .destinations-intro h2 {
+    font-size: 1.25rem;
+  }
+  .card-image {
+    height: 120px;
+  }
+}

@@ -1,0 +1,130 @@
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(31, 33, 49, 0.96);       /* Slightly dark for readable text */
+  background-color: #f2f4f8;           /* Nice light shade */
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Body layout and background */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f2f4f8;                /* Soft, non-white background */
+}
+
+/* Headings */
+h1, h2, h3, h4, h5 {
+  font-weight: 700;
+  color: #21253b;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 2.25em;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 1.68em;
+  margin-bottom: 0.8rem;
+}
+
+/* Paragraphs and main text */
+p {
+  font-size: 1.07em;
+  color: #23243b;
+  max-width: 62em;
+  margin: 0.4em 0 1.4em 0;
+  line-height: 1.7;
+}
+
+/* Links */
+a {
+  font-weight: 500;
+  color: #29539B;
+  text-decoration: none;
+  transition: color 0.14s;
+}
+
+a:hover {
+  color: #FFD33D;
+  text-decoration: underline;
+}
+
+/* Buttons */
+button {
+  border-radius: 8px;
+  border: 1px solid #29539B;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 600;
+  background-color: #29539B;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.25s, border-color 0.2s;
+}
+button:hover {
+  background-color: #FFD33D;
+  color: #23253b;
+  border-color: #FFD33D;
+}
+button:focus,
+button:focus-visible {
+  outline: 3px solid #29539B;
+}
+
+ul, ol {
+  padding-left: 1.4em;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 0.4em;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #e1e3f0;
+    background-color: #24242b;
+  }
+  body {
+    background: #23233a;
+  }
+  a:hover {
+    color: #FFD33D;
+  }
+  button {
+    background-color: #23233a;
+    color: #FFD33D;
+  }
+}
+
+
+/* Set box-sizing globally for predictability */
+*, *:before, *:after {
+  box-sizing: border-box;
+}
+body {
+  min-height: 100vh;
+  min-width: 320px;
+  margin: 0;
+  background: url('/bg-mountain.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+body::before {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background: rgba(30, 40, 60, 0.32);
+}
